@@ -17,6 +17,7 @@ import clsx from "clsx";
 
 export async function loader() {
 	const repoNames: string[] = [
+		"birthday-os",
 		"hither-and-dither",
 		"paper-strings",
 		"app-alert",
