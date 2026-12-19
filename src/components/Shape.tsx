@@ -17,8 +17,8 @@ export default function Shape({ src, top, right, z = 1, width, delay = 0, rotate
 			className="absolute animate-float"
 			style={
 				{
-					top: `calc(${top} + ${(mousePosition.y * z) / 150}px`,
-					right: `calc(${right} - ${(mousePosition.x * z) / 150}px`,
+					top: `calc(${top} + ${(mousePosition.y * z) / 150}px)`,
+					right: `calc(${right} - ${(mousePosition.x * z) / 150}px)`,
 					zIndex: z,
 					"--delay": `${delay * 200}ms`,
 				} as React.CSSProperties
